@@ -8,7 +8,11 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-Spidey crawls a site with a bounded pool of worker threads, indexes every page as it arrives, and streams its internal state (workers, frontier, visited set, top terms) to a React dashboard over Server-Sent Events. You can pause, resume, stop, or add seeds while a crawl is running, and search the index at any point.
+## Watch the index grow
+
+Start a shallow crawl on a site you control. Search for a term while the workers are still fetching pages, pause the crawl, then repeat the query after resuming. The index becomes searchable as each page arrives.
+
+The [Python backend](backend/app.py) streams worker activity, queued URLs and term counts over Server-Sent Events. The [React dashboard](src/App.tsx) displays those updates alongside the crawl controls.
 
 ## Features
 
